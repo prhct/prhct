@@ -1,5 +1,4 @@
 - 👋 Hi, I’m @prhct
-- 🌱 I’m currently learning C++ and python
 - 📫 How to reach me : Email at prhct2841@163.com
 
 <!---
